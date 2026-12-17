@@ -57,4 +57,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
+## Math
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0050-powx-n) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
