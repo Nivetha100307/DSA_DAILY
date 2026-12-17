@@ -6,18 +6,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0112-path-sum) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0112-path-sum) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0112-path-sum) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
@@ -28,4 +31,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0100-same-tree) |
 | [0112-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0112-path-sum) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
+## String
+|  |
+| ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
+## Design
+|  |
+| ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
 <!---LeetCode Topics End-->
