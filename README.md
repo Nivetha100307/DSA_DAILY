@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0102-binary-tree-level-order-traversal) |
 | [0112-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0112-path-sum) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0112-path-sum) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -26,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0102-binary-tree-level-order-traversal) |
 | [0112-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0112-path-sum) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
@@ -39,12 +42,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0102-binary-tree-level-order-traversal) |
 | [0112-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0112-path-sum) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
 ## String
 |  |
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
 ## Design
 |  |
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
 <!---LeetCode Topics End-->
