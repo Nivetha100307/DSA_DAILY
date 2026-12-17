@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0171-excel-sheet-column-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0171-excel-sheet-column-number) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
 ## Design
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0050-powx-n) |
+| [0171-excel-sheet-column-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0171-excel-sheet-column-number) |
 | [0367-valid-perfect-square](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0367-valid-perfect-square) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Recursion
