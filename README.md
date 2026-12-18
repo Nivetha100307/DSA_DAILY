@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
+| [2187-minimum-time-to-complete-trips](https://github.com/Nivetha100307/DSA_DAILY/tree/master/2187-minimum-time-to-complete-trips) |
 ## Math
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
+| [2187-minimum-time-to-complete-trips](https://github.com/Nivetha100307/DSA_DAILY/tree/master/2187-minimum-time-to-complete-trips) |
 ## Stack
 |  |
 | ------- |
