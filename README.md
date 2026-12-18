@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0033-search-in-rotated-sorted-array) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0367-valid-perfect-square](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0367-valid-perfect-square) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0033-search-in-rotated-sorted-array) |
 | [0053-maximum-subarray](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0053-maximum-subarray) |
 | [0303-range-sum-query-immutable](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0724-find-pivot-index) |
