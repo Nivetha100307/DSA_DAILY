@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0701-insert-into-a-binary-search-tree) |
 ## DP on Trees
 |  |
 | ------- |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0367-valid-perfect-square) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0700-search-in-a-binary-search-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 ## Math
 |  |
