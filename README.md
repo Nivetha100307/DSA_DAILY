@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0050-powx-n) |
+| [0070-climbing-stairs](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0171-excel-sheet-column-number) |
 | [0367-valid-perfect-square](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0509-fibonacci-number) |
@@ -128,9 +129,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
