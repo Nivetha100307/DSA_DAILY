@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0450-delete-node-in-a-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0701-insert-into-a-binary-search-tree) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Nivetha100307/DSA_DAILY/tree/master/2187-minimum-time-to-complete-trips) |
 ## Math
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1480-running-sum-of-1d-array) |
+| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Nivetha100307/DSA_DAILY/tree/master/2187-minimum-time-to-complete-trips) |
 ## Stack
