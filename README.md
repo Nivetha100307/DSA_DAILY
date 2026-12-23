@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0102-binary-tree-level-order-traversal) |
 | [0112-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0101-symmetric-tree) |
 | [0112-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0102-binary-tree-level-order-traversal) |
 | [0112-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0112-path-sum) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
@@ -45,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -135,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0070-climbing-stairs) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0509-fibonacci-number) |
 ## Memoization
