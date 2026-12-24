@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0033-search-in-rotated-sorted-array) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0367-valid-perfect-square](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0441-arranging-coins) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0449-serialize-and-deserialize-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0700-search-in-a-binary-search-tree) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0171-excel-sheet-column-number) |
 | [0367-valid-perfect-square](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0367-valid-perfect-square) |
+| [0441-arranging-coins](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0509-fibonacci-number) |
 | [1492-the-kth-factor-of-n](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1492-the-kth-factor-of-n) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/2520-count-the-digits-that-divide-a-number) |
