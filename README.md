@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0171-excel-sheet-column-number) |
 | [0367-valid-perfect-square](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0367-valid-perfect-square) |
 | [0509-fibonacci-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0509-fibonacci-number) |
+| [1492-the-kth-factor-of-n](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1492-the-kth-factor-of-n) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Recursion
 |  |
@@ -147,4 +148,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Nivetha100307/DSA_DAILY/tree/master/0509-fibonacci-number) |
+## Number Theory
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1492-the-kth-factor-of-n) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Nivetha100307/DSA_DAILY/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
